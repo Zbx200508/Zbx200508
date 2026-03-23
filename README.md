@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Zhang
 
-<!--
-**Zbx200508/Zbx200508** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an aspiring AI Product Manager with internship experience in toB mid-platform products, prompt design, structured LLM output workflows, and data-oriented product thinking.
 
-Here are some ideas to get you started:
+## Current Focus
+- AI Product Management
+- Data Product Thinking
+- Prompt design and structured LLM workflows
+- Building MVPs with Python, FastAPI, SQL, and React
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I’m Working On
+- HKDL brand monitoring product: AI summary workflow design
+- Prompt Batch Runner 2.0
+- Automated Insight Report Agent
+- Personal portfolio website
+
+## Skills in Progress
+- Python
+- SQL
+- FastAPI
+- React / Next.js
+- Git / GitHub
+- RAG and LLM fundamentals
+
+## Goal
+Build practical AI products and become a competitive AI / Data Product Manager candidate for 2026 campus recruiting.
